@@ -1,0 +1,15 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v4.5.1
+_src_path: https://github.com/jupyterlab/extension-template
+author_email: amvfti@gmail.com
+author_name: jupyterlab-ghostty-terminal
+has_ai_rules: false
+has_binder: false
+has_settings: true
+kind: frontend-and-server
+labextension_name: jupyterlab-ghostty-terminal
+project_short_description: A terminal emulator powered by libghostty.
+python_name: jupyterlab_ghostty_terminal
+repository: https://github.com/mvfti/jupyterlab-ghostty-terminal
+test: true
+

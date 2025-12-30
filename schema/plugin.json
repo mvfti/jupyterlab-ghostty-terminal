@@ -1,0 +1,8 @@
+{
+  "jupyter.lab.shortcuts": [],
+  "title": "jupyterlab-ghostty-terminal",
+  "description": "jupyterlab-ghostty-terminal settings.",
+  "type": "object",
+  "properties": {},
+  "additionalProperties": false
+}
